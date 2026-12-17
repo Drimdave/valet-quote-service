@@ -1,5 +1,13 @@
 # valet-quote-service
 
+<p align="left">
+  <a href="https://github.com/Drimdave/valet-quote-service/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Drimdave/valet-quote-service/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status" /></a>
+  <img src="https://img.shields.io/badge/tests-31_passing-2ea44f?style=flat-square" alt="31 tests passing" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/MCP-Server-1B365D?style=flat-square" alt="MCP Server" />
+  <a href="https://valet-quote-service.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+</p>
+
 A small price-quote service for an **unofficial demo agent** built on Agentplace as part of a job application (Full-Stack Engineer test task). It is not affiliated with, or endorsed by, the business whose public price list it uses (JB Mobile Valeting, Cambridge). Nothing here sends data to that business.
 
 ## Live
